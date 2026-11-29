@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-11-29T12:09:54+09:00",
+  "updated": "2026-11-29T23:29:33+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,66 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "507940",
+      "league": "B.NEXT",
+      "date": "2026-11-29 (日)",
+      "match": "山口 vs 湘南",
+      "venue": "J:comアリーナ下関",
+      "crew": "野田 宏樹 ／ 荒木 晋之 ／ 土江 翔平",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "土江 翔平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507940",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507940&tab=4"
+    },
+    {
+      "key": "507412",
+      "league": "B.ONE",
+      "date": "2026-11-29 (日)",
+      "match": "香川 vs 奈良",
+      "venue": "善通寺市民体育館",
+      "crew": "豊田 康平 ／ 佐藤 浩太 ／ 山田 佳奈",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507412",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507412&tab=4"
+    },
+    {
+      "key": "507407",
+      "league": "B.ONE",
+      "date": "2026-11-29 (日)",
+      "match": "岡山 vs FE名古屋",
+      "venue": "シゲトーアリーナ岡山",
+      "crew": "橋本 恵一 ／ 前田 隼大 ／ 伊藤 彰二",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "橋本 恵一"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507407",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507407&tab=4"
+    },
     {
       "key": "507939",
       "league": "B.NEXT",

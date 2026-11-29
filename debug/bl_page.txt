@@ -1,8 +1,8 @@
-# ID=bl:507940
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507940&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/11/29 山口 VS 湘南 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-11-29T23:27:05+09:00
+# ID=bl:507408
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507408&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/11/30 岡山 VS FE名古屋 | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2026-11-30T01:36:12+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,60 +22,46 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/11/29 山口 VS 湘南
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/11/30 岡山 VS FE名古屋
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-三重
-92
-品川
-89
-FINAL
-山口
-72
-湘南
-81
-2026.11.29（日）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
+12:35
+岡山
+-
+FE名古屋
+-
+2026.11.30（月）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
-山口パッツファイブ
+トライフープ岡山
 
-B.NEXT ｜2位
-72
+B.ONE｜西地区 2位
+--
 HOME
 
-山口県｜下関
+岡山県｜シゲトー
 
-14:05 TIP OFF
+12:35 TIP OFF
 
-17
-1Q
-24
-10
-2Q
-27
-17
-3Q
-21
-28
-4Q
-9
+VS
 
-FINAL
+ファイティングイーグルス名古屋
 
-ウォルガ湘南
-
-B.NEXT ｜1位
-81
+B.ONE｜西地区 3位
+--
 AWAY
-会場：J:comアリーナ下関
-人数：1728人
-レフェリー：野田 宏樹／荒木 晋之／土江 翔平
-見逃し配信
+会場：シゲトーアリーナ岡山
+
+チケット購入
+試合情報
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -85,16 +71,10 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-山口パッツファイブ
+トライフープ岡山
 HOME
-
-試合レポート
-
-ウォルガ湘南
+ファイティングイーグルス名古屋
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

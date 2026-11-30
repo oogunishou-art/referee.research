@@ -1,8 +1,8 @@
-# ID=bl:507941
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507941&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/04 湘南 VS 三重 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-01T02:16:07+09:00
+# ID=bl:507408
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507408&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/11/30 岡山 VS FE名古屋 | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-01T05:34:03+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,36 +22,48 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/04 湘南 VS 三重
-2026.12.04（金）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/11/30 岡山 VS FE名古屋
+2026.11.30（月）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
-ウォルガ湘南
+トライフープ岡山
 
-B.NEXT ｜1位
---
+B.ONE｜西地区 2位
+72
 HOME
 
-神奈川県｜寒川
+岡山県｜シゲトー
 
-19:05 TIP OFF
+12:35 TIP OFF
 
-VS
+18
+1Q
+14
+22
+2Q
+13
+13
+3Q
+17
+19
+4Q
+19
 
-ヴィアティン三重
+FINAL
 
-B.NEXT ｜4位
---
+ファイティングイーグルス名古屋
+
+B.ONE｜西地区 4位
+63
 AWAY
-会場：シンコースポーツ寒川アリーナ(寒川総合体育館)
-
-チケット購入
+会場：シゲトーアリーナ岡山
+人数：2428人
+レフェリー：橋本 恵一／前田 隼大／伊藤 彰二
+見逃し配信
 試合情報
 
 SHARE ON :
 
-放送予定
-バスケットLIVE
 クラブデータ
 試合レポート
 テキスト速報
@@ -61,10 +73,16 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-ウォルガ湘南
+トライフープ岡山
 HOME
-ヴィアティン三重
+
+試合レポート
+
+ファイティングイーグルス名古屋
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

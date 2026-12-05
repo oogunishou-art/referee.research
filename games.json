@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-05T12:44:40+09:00",
+  "updated": "2026-12-05T23:37:15+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,26 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "507437",
+      "league": "B.ONE",
+      "date": "2026-12-05 (土)",
+      "match": "愛媛 vs 徳島",
+      "venue": "松山市総合コミュニティセンター",
+      "crew": "橋本 恵一 ／ 林 大貴 ／ 中根 俊彦",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "橋本 恵一"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507437",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507437&tab=4"
+    },
     {
       "key": "506621",
       "league": "B.PREMIER",
@@ -53,6 +73,26 @@
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506621&tab=4"
     },
     {
+      "key": "506620",
+      "league": "B.PREMIER",
+      "date": "2026-12-05 (土)",
+      "match": "京都 vs 広島",
+      "venue": "にっしんでんきアリーナ京都(京都市体育館)",
+      "crew": "市川 雄介 ／ 豊田 康平 ／ 増渕 泰久",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506620",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506620&tab=4"
+    },
+    {
       "key": "506617",
       "league": "B.PREMIER",
       "date": "2026-12-04 (金)",
@@ -69,7 +109,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506621",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506617",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506617&tab=4"
     },
     {

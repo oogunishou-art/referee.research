@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-05T08:23:19+09:00",
+  "updated": "2026-12-05T12:44:40+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,26 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506621",
+      "league": "B.PREMIER",
+      "date": "2026-12-05 (土)",
+      "match": "神戸 vs A千葉",
+      "venue": "GLION ARENA KOBE",
+      "crew": "漆間 大吾 ／ 眞榮喜 工 ／ 浅野 慶太郎",
+      "groups": [
+        "urushima"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506621",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506621&tab=4"
+    },
     {
       "key": "506617",
       "league": "B.PREMIER",
@@ -49,7 +69,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506617",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506621",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506617&tab=4"
     },
     {

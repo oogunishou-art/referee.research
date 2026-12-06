@@ -1,8 +1,8 @@
-# ID=bl:507945
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507945&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/19 山口 VS 湘南 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:507426
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507426&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/07 東京U VS 八王子 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-07T01:40:50+09:00
+# 取得: 2026-12-07T02:59:27+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,7 +22,7 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/19 山口 VS 湘南
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/07 東京U VS 八王子
 B.PREMIER
 B.ONE
 B.NEXT
@@ -31,52 +31,27 @@ B.NEXT
 -
 八王子
 -
-19:05
-A東京
--
-A千葉
--
-19:05
-横浜BC
--
-京都
--
-19:05
-信州
--
-千葉J
--
-19:05
-神戸
--
-茨城
--
-19:05
-広島
--
-秋田
--
-2026.12.19（土）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
+2026.12.07（月）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
-山口パッツファイブ
+東京ユナイテッドバスケットボールクラブ
 
-B.NEXT ｜3位
+B.ONE｜東地区 2位
 --
 HOME
 
-山口県｜俵田
+東京都｜中央区
 
-15:05 TIP OFF
+16:05 TIP OFF
 
 VS
 
-ウォルガ湘南
+東京八王子ビートレインズ
 
-B.NEXT ｜1位
+B.ONE｜東地区 5位
 --
 AWAY
-会場：俵田翁記念体育館
+会場：中央区立総合スポーツセンター
 
 チケット購入
 
@@ -84,6 +59,8 @@ SHARE ON :
 
 放送予定
 バスケットLIVE
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -93,9 +70,9 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-山口パッツファイブ
+東京ユナイテッドバスケットボールクラブ
 HOME
-ウォルガ湘南
+東京八王子ビートレインズ
 AWAY
 おすすめコンテンツ​
 

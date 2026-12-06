@@ -1,8 +1,8 @@
-# ID=bl:507437
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507437&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/05 愛媛 VS 徳島 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:507438
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507438&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/06 愛媛 VS 徳島 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-06T12:23:41+09:00
+# 取得: 2026-12-06T23:35:10+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,105 +22,105 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/05 愛媛 VS 徳島
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/06 愛媛 VS 徳島
 B.PREMIER
 B.ONE
 B.NEXT
-13:05
+FINAL
 鹿児島
--
+92
 東京Z
--
-14:05
+102
+FINAL
 岩手
--
+103
 福島
--
-14:05
+88
+FINAL
 越谷
--
+89
 香川
--
-14:05
+81
+FINAL
 金沢
--
+65
 新潟
--
-14:05
+78
+FINAL
 福井
--
+67
 横浜EX
--
-14:05
+75
+FINAL
 岐阜
--
+54
 熊本
--
-14:05
+99
+FINAL
 岡山
--
+89
 立川
--
-14:05
+75
+FINAL
 愛媛
--
+78
 徳島
--
-15:05
+72
+FINAL
 青森
--
+69
 福岡
--
-16:05
+94
+FINAL
 山形
--
+53
 静岡
--
-17:05
+89
+FINAL
 東京U
--
+69
 八王子
--
-17:05
+63
+FINAL
 奈良
--
+73
 FE名古屋
--
-2026.12.05（土）
+81
+2026.12.06（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
 愛媛オレンジバイキングス
 
-B.ONE｜南地区 5位
-74
+B.ONE｜南地区 4位
+78
 HOME
 
 愛媛県｜コミセン
 
 14:05 TIP OFF
 
-22
+16
 1Q
-20
-20
+15
+26
 2Q
-18
+14
 14
 3Q
-23
-18
-4Q
 21
+22
+4Q
+22
 
 FINAL
 
 徳島ガンバロウズ
 
-B.ONE｜西地区 1位
-82
+B.ONE｜西地区 2位
+72
 AWAY
 会場：松山市総合コミュニティセンター
-人数：2236人
+人数：1975人
 レフェリー：橋本 恵一／林 大貴／中根 俊彦
 見逃し配信
 試合情報

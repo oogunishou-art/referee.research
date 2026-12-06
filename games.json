@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-06T12:24:37+09:00",
+  "updated": "2026-12-06T23:39:18+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,46 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "507438",
+      "league": "B.ONE",
+      "date": "2026-12-06 (日)",
+      "match": "愛媛 vs 徳島",
+      "venue": "松山市総合コミュニティセンター",
+      "crew": "橋本 恵一 ／ 林 大貴 ／ 中根 俊彦",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "橋本 恵一"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507438",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507438&tab=4"
+    },
+    {
+      "key": "506626",
+      "league": "B.PREMIER",
+      "date": "2026-12-06 (日)",
+      "match": "佐賀 vs 島根",
+      "venue": "SAGAアリーナ",
+      "crew": "加藤 誉樹 ／ 秋山 厚志 ／ 川島 司",
+      "groups": [
+        "kato"
+      ],
+      "hits": {
+        "kato": [
+          "加藤 誉樹"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506626",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506626&tab=4"
+    },
     {
       "key": "507437",
       "league": "B.ONE",

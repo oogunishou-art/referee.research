@@ -1,8 +1,8 @@
-# ID=bl:507426
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507426&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/07 東京U VS 八王子 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:507452
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507452&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/09 熊本 VS 八王子 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-07T12:39:25+09:00
+# 取得: 2026-12-08T02:21:49+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,27 +22,19 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/07 東京U VS 八王子
-B.PREMIER
-B.ONE
-B.NEXT
-16:05
-東京U
--
-八王子
--
-2026.12.07（月）
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/09 熊本 VS 八王子
+2026.12.09（水）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
-東京ユナイテッドバスケットボールクラブ
+熊本ヴォルターズ
 
-B.ONE｜東地区 2位
+B.ONE｜南地区 1位
 --
 HOME
 
-東京都｜中央区
+熊本県｜熊本県総
 
-16:05 TIP OFF
+19:05 TIP OFF
 
 VS
 
@@ -51,9 +43,10 @@ VS
 B.ONE｜東地区 5位
 --
 AWAY
-会場：中央区立総合スポーツセンター
+会場：熊本県立総合体育館
 
 チケット購入
+試合情報
 
 SHARE ON :
 
@@ -70,7 +63,7 @@ U-NEXT
 テキスト速報
 ボックススコア
 関連リンク
-東京ユナイテッドバスケットボールクラブ
+熊本ヴォルターズ
 HOME
 東京八王子ビートレインズ
 AWAY

@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-07T12:41:42+09:00",
+  "updated": "2026-12-08T02:27:54+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,30 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506631",
+      "league": "B.PREMIER",
+      "date": "2026-12-07 (月)",
+      "match": "神戸 vs 茨城",
+      "venue": "GLION ARENA KOBE",
+      "crew": "漆間 大吾 ／ 眞榮喜 工 ／ 豊田 康平",
+      "groups": [
+        "urushima",
+        "shimane"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ],
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506631",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506631&tab=4"
+    },
     {
       "key": "507438",
       "league": "B.ONE",

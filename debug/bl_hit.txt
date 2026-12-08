@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506631&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/07 神戸 VS 茨城 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-08T16:47:16+09:00
+# 取得: 2026-12-09T02:00:34+09:00
 
 SDGs等への取り組み
 グッズ
@@ -23,6 +23,69 @@ B.LEAGUE
 
 チケット購入
 日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/07 神戸 VS 茨城
+B.PREMIER
+B.ONE
+B.NEXT
+18:35
+東京Z
+-
+岩手
+-
+19:05
+青森
+-
+鹿児島
+-
+19:05
+山形
+-
+福井
+-
+19:05
+埼玉
+-
+岐阜
+-
+19:05
+立川
+-
+東京U
+-
+19:05
+横浜EX
+-
+福岡
+-
+19:05
+新潟
+-
+奈良
+-
+19:05
+金沢
+-
+愛媛
+-
+19:05
+FE名古屋
+-
+越谷
+-
+19:05
+徳島
+-
+静岡
+-
+19:05
+香川
+-
+岡山
+-
+19:05
+熊本
+-
+八王子
+-
 2026.12.07（月）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 

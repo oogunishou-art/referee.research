@@ -1,8 +1,8 @@
-# ID=bl:507452
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507452&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/09 熊本 VS 八王子 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:507461
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507461&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/11 八王子 VS 立川 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-09T15:52:36+09:00
+# 取得: 2026-12-10T04:12:20+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,91 +22,28 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/09 熊本 VS 八王子
-B.PREMIER
-B.ONE
-B.NEXT
-18:35
-東京Z
--
-岩手
--
-19:05
-青森
--
-鹿児島
--
-19:05
-山形
--
-福井
--
-19:05
-埼玉
--
-岐阜
--
-19:05
-立川
--
-東京U
--
-19:05
-横浜EX
--
-福岡
--
-19:05
-新潟
--
-奈良
--
-19:05
-金沢
--
-愛媛
--
-19:05
-FE名古屋
--
-越谷
--
-19:05
-徳島
--
-静岡
--
-19:05
-香川
--
-岡山
--
-19:05
-熊本
--
-八王子
--
-2026.12.09（水）
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/11 八王子 VS 立川
+2026.12.11（金）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
-
-熊本ヴォルターズ
-
-B.ONE｜南地区 1位
---
-HOME
-
-熊本県｜熊本県総
-
-19:05 TIP OFF
-
-VS
 
 東京八王子ビートレインズ
 
 B.ONE｜東地区 5位
 --
+HOME
+
+東京都｜エスアリ
+
+19:05 TIP OFF
+
+VS
+
+立川ダイス
+
+B.ONE｜東地区 3位
+--
 AWAY
-会場：熊本県立総合体育館
+会場：エスフォルタアリーナ八王子(メイン)
 
 チケット購入
 試合情報
@@ -126,9 +63,9 @@ U-NEXT
 テキスト速報
 ボックススコア
 関連リンク
-熊本ヴォルターズ
-HOME
 東京八王子ビートレインズ
+HOME
+立川ダイス
 AWAY
 おすすめコンテンツ​
 

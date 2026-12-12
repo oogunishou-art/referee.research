@@ -1,8 +1,8 @@
-# ID=bl:507473
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507473&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/12 愛媛 VS 横浜EX | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-12T20:54:54+09:00
+# ID=bl:507474
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507474&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/13 愛媛 VS 横浜EX | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2026-12-13T05:57:15+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,101 +22,86 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/12 愛媛 VS 横浜EX
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/13 愛媛 VS 横浜EX
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-徳島
-70
-FE名古屋
-87
-FINAL
-八王子
-69
-立川
-81
-FINAL
-新潟
-98
-山形
-69
-FINAL
-岐阜
-82
-香川
-78
-FINAL
-静岡
-85
-東京Z
-66
-FINAL
-岡山
-90
-奈良
-62
-FINAL
-愛媛
-73
-横浜EX
-84
-FINAL
-岩手
-78
-金沢
-72
-FINAL
+13:35
 福島
-86
+-
 青森
-81
-FINAL
+-
+14:05
+岩手
+-
+金沢
+-
+14:05
 越谷
-82
+-
 埼玉
-74
-2026.12.12（土）
+-
+14:05
+新潟
+-
+山形
+-
+14:05
+岐阜
+-
+香川
+-
+14:05
+静岡
+-
+東京Z
+-
+14:05
+岡山
+-
+奈良
+-
+14:05
+徳島
+-
+FE名古屋
+-
+14:05
+愛媛
+-
+横浜EX
+-
+2026.12.13（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
 愛媛オレンジバイキングス
 
 B.ONE｜南地区 4位
-73
+--
 HOME
 
 愛媛県｜コミセン
 
 14:05 TIP OFF
 
-20
-1Q
-14
-12
-2Q
-27
-25
-3Q
-12
-16
-4Q
-31
-
-FINAL
+VS
 
 横浜エクセレンス
 
 B.ONE｜中地区 1位
-84
+--
 AWAY
 会場：松山市総合コミュニティセンター
-人数：1748人
-レフェリー：塩谷 禎／赤沼 裕紀／佐藤 慎士
-見逃し配信
+
+チケット購入
 試合情報
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -128,14 +113,8 @@ SHARE ON :
 関連リンク
 愛媛オレンジバイキングス
 HOME
-
-試合レポート
-
 横浜エクセレンス
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506641&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/12 A東京 VS 北海道 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-12T20:56:01+09:00
+# 取得: 2026-12-13T06:00:00+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,46 +26,71 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
+13:05
 名古屋D
-93
+-
 佐賀
-75
-FINAL
+-
+13:35
+島根
+-
+琉球
+-
+14:05
 秋田
-91
+-
 千葉J
-90
-FINAL
+-
+14:05
+A千葉
+-
+仙台
+-
+14:05
 富山
-86
+-
 横浜BC
-62
-FINAL
+-
+14:05
+信州
+-
+大阪
+-
+14:35
+京都
+-
+神戸
+-
+15:05
 茨城
-63
+-
 川崎
-80
-FINAL
+-
+15:05
 宇都宮
-79
+-
 東京SR
-101
-FINAL
-長崎
-92
-滋賀
-88
-FINAL
+-
+15:05
 A東京
-78
+-
 北海道
-87
-FINAL
+-
+15:05
+三遠
+-
+群馬
+-
+17:05
 広島
-82
+-
 三河
-77
+-
+17:05
+長崎
+-
+滋賀
+-
 2026.12.12（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -102,7 +127,7 @@ AWAY
 会場：TOYOTA ARENA TOKYO
 人数：9079人
 レフェリー：桑原 一貴／豊田 康平／冨士 将史
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

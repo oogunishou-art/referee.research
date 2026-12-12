@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-12T15:40:44+09:00",
+  "updated": "2026-12-12T16:19:33+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -49,7 +49,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/507471",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506638",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506640&tab=4"
     },
     {
@@ -69,7 +69,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/507471",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506638",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506633&tab=4"
     },
     {

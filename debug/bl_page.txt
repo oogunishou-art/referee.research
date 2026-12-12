@@ -1,8 +1,8 @@
 # ID=bl:507473
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=507473&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/12 愛媛 VS 横浜EX | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-12T11:37:05+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506643/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
+# 取得: 2026-12-12T13:43:56+09:00
 
 SDGs等への取り組み
 グッズ
@@ -98,6 +98,7 @@ B.ONE｜中地区 1位
 AWAY
 会場：松山市総合コミュニティセンター
 
+レフェリー：塩谷 禎／赤沼 裕紀／佐藤 慎士
 チケット購入
 試合情報
 
@@ -111,6 +112,243 @@ U-NEXT
 試合レポート
 テキスト速報
 ボックススコア
+ALL
+1Q
+愛媛オレンジバイキングス
+#
+	
+S
+	
+選手
+	
+ポジション
+	
+プレー時間
+	
+得点
+	
+フィールドゴール
+	
+2Pt
+	
+3Pt
+	
+フリースロー
+	
+シュート
+	
+リバウンド
+	
+アシスト
+	
+ターンオーバー
+	
+スティール
+	
+ブロック
+	
+ファウル
+	
+貢献度
+
+
+PLAYER
+	
+PO
+	
+MIN
+	
+PTS
+	
+FGM
+	
+FGA
+	
+FG%
+	
+2FGM
+	
+2FGA
+	
+2FG%
+	
+3FGM
+	
+3FGA
+	
+3FG%
+	
+FTM
+	
+FTA
+	
+FT%
+	
+EFG%
+	
+TS%
+	
+OR
+	
+DR
+	
+TR
+	
+AS
+	
+AST/TO
+	
+TO
+	
+ST
+	
+BS
+	
+BSR
+	
+F
+	
+FD
+	
+EFF
+	
++/-
+
+1	〇	林 瑛司	SG/SF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+2	〇	古野 拓巳	PG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+3	〇	マイケル・パーカー	PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+5	 	伊久江 ロイ英輝	SF/PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+8	 	青木 龍史	PG/SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+11	〇	ネマニャ・ラドヴィッチ	C/PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+13	 	俊野 佳彦	SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+14	 	兒玉 貴通	PG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+17	 	武内 理貴	SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+44	 	シャキール・ハインズ	SF/PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+50	〇	ミッチェル・ワット	C/PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+78	 	田渡 凌	PG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+TEAM / COACHES	 	 	0			0%	0	0	0%	0	0	0%	0	0	0%	0.0%	0.0%	0	0	0	0	0	0	0	0	0	0	0	0	-
+合計	 	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+
+データが存在しない場合、[ - ]が表示されます
+
+用語解説
+横浜エクセレンス
+#
+	
+S
+	
+選手
+	
+ポジション
+	
+プレー時間
+	
+得点
+	
+フィールドゴール
+	
+2Pt
+	
+3Pt
+	
+フリースロー
+	
+シュート
+	
+リバウンド
+	
+アシスト
+	
+ターンオーバー
+	
+スティール
+	
+ブロック
+	
+ファウル
+	
+貢献度
+
+
+PLAYER
+	
+PO
+	
+MIN
+	
+PTS
+	
+FGM
+	
+FGA
+	
+FG%
+	
+2FGM
+	
+2FGA
+	
+2FG%
+	
+3FGM
+	
+3FGA
+	
+3FG%
+	
+FTM
+	
+FTA
+	
+FT%
+	
+EFG%
+	
+TS%
+	
+OR
+	
+DR
+	
+TR
+	
+AS
+	
+AST/TO
+	
+TO
+	
+ST
+	
+BS
+	
+BSR
+	
+F
+	
+FD
+	
+EFF
+	
++/-
+
+1	 	トレイ・ボイド	SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+2	 	古賀 森人	PG/SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+3	〇	アロン・レーガン	SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+6	 	シェイク・ケイタ	C/PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+11	 	ザック・モーア	SF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+13	〇	大橋 大空	PG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+18	〇	クーリバリ セリンムルタラ	SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+21	〇	エライジャ・ウィリアムス	PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+33	 	杉山 裕介	PG/SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+34	〇	ベンジャミン・ローソン	C/PF	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+35	 	オドゲレル トルガ	PG/SG	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+TEAM / COACHES	 	 	0			0%	0	0	0%	0	0	0%	0	0	0%	0.0%	0.0%	0	0	0	0	0	0	0	0	0	0	0	0	-
+合計	 	00:00	0	0	0	0%	0	0	0%	0	0	0%	0	0	0%	-	0.0%	0	0	0	0	-	0	0	0	0	0	0	0	-
+
+データが存在しない場合、[ - ]が表示されます
+
+用語解説
 クラブデータ
 試合レポート
 テキスト速報

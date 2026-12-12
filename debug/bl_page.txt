@@ -1,8 +1,8 @@
 # ID=bl:507473
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=507473&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/12 愛媛 VS 横浜EX | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506640/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
-# 取得: 2026-12-12T17:17:59+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-12T20:54:54+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,11 +26,6 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-4Q 残り0:14
-福島
-83
-青森
-81
 FINAL
 徳島
 70
@@ -66,12 +61,17 @@ FINAL
 73
 横浜EX
 84
-試合終了
+FINAL
 岩手
 78
 金沢
 72
-試合終了
+FINAL
+福島
+86
+青森
+81
+FINAL
 越谷
 82
 埼玉

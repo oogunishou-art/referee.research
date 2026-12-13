@@ -1,8 +1,8 @@
 # ID=bl:507474
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=507474&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/13 愛媛 VS 横浜EX | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506656/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
-# 取得: 2026-12-13T15:31:25+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506657/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
+# 取得: 2026-12-13T18:43:53+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,73 +26,91 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
+FINAL
 福島
-77
+89
 青森
-69
+87
+FINAL
 岩手
-46
+75
 金沢
-43
-越谷
-38
-埼玉
-55
-新潟
 73
+FINAL
+越谷
+85
+埼玉
+79
+FINAL
+新潟
+102
 山形
-52
+74
+FINAL
 岐阜
-43
+67
 香川
-34
+72
+FINAL
 静岡
-43
+77
 東京Z
-38
+70
+FINAL
 岡山
-53
+83
 奈良
-54
+87
+FINAL
 徳島
-55
+83
 FE名古屋
-52
+81
+FINAL
 愛媛
-42
+77
 横浜EX
-60
+96
 2026.12.13（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
 愛媛オレンジバイキングス
 
-B.ONE｜南地区 4位
+B.ONE｜南地区 5位
+77
 HOME
 
 愛媛県｜コミセン
 
 14:05 TIP OFF
 
+12
+1Q
+30
+30
+2Q
+23
+9
+3Q
+20
+26
+4Q
+23
+
+FINAL
+
 横浜エクセレンス
 
 B.ONE｜中地区 1位
+96
 AWAY
 会場：松山市総合コミュニティセンター
-
-ライブ配信
+人数：1933人
+レフェリー：塩谷 禎／赤沼 裕紀／佐藤 慎士
+見逃し配信
 試合情報
 
 SHARE ON :
-
-放送予定
-バスケットLIVE
-DAZN
-U-NEXT
-
-更新方法: 自動
-
-手動
 
 クラブデータ
 試合レポート
@@ -105,8 +123,14 @@ U-NEXT
 関連リンク
 愛媛オレンジバイキングス
 HOME
+
+試合レポート
+
 横浜エクセレンス
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

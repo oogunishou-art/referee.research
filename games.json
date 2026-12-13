@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-13T14:22:11+09:00",
+  "updated": "2026-12-13T14:49:43+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,26 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506650",
+      "league": "B.PREMIER",
+      "date": "2026-12-13 (日)",
+      "match": "A東京 vs 北海道",
+      "venue": "TOYOTA ARENA TOKYO",
+      "crew": "桑原 一貴 ／ 豊田 康平 ／ 冨士 将史",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506654",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506650&tab=4"
+    },
     {
       "key": "506649",
       "league": "B.PREMIER",
@@ -51,6 +71,26 @@
       "verified": true,
       "live_url": "https://basketball.mb.softbank.jp/lives/506654",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506649&tab=4"
+    },
+    {
+      "key": "506648",
+      "league": "B.PREMIER",
+      "date": "2026-12-13 (日)",
+      "match": "宇都宮 vs 東京SR",
+      "venue": "日環アリーナ栃木",
+      "crew": "加藤 誉樹 ／ 高城 邦弘 ／ 菊池 瑞昭",
+      "groups": [
+        "kato"
+      ],
+      "hits": {
+        "kato": [
+          "加藤 誉樹"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506654",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506648&tab=4"
     },
     {
       "key": "506641",

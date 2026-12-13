@@ -1,8 +1,8 @@
 # ID=bl:506650
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506650&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/13 A東京 VS 北海道 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506657/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
-# 取得: 2026-12-13T18:45:14+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-14T05:11:13+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,71 +26,16 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-3Q 残り0:50
-広島
-69
-三河
-58
-3Q 残り3:11
-長崎
-58
-滋賀
-45
-FINAL
-名古屋D
-79
-佐賀
-62
-FINAL
-島根
-90
-琉球
-80
-FINAL
-秋田
-90
-千葉J
-114
-FINAL
-A千葉
-74
-仙台
-105
-FINAL
-富山
-101
-横浜BC
-75
-FINAL
-信州
-66
-大阪
-72
-FINAL
-京都
-73
-神戸
-65
-FINAL
-茨城
-92
-川崎
-87
-FINAL
-宇都宮
-72
-東京SR
-82
-FINAL
-A東京
-89
-北海道
-77
-FINAL
-三遠
-69
-群馬
-79
+19:05
+東京U
+-
+福井
+-
+19:05
+熊本
+-
+鹿児島
+-
 2026.12.13（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -127,7 +72,7 @@ AWAY
 会場：TOYOTA ARENA TOKYO
 人数：9216人
 レフェリー：桑原 一貴／豊田 康平／冨士 将史
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

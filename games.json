@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-13T12:32:34+09:00",
+  "updated": "2026-12-13T14:22:11+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,26 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506649",
+      "league": "B.PREMIER",
+      "date": "2026-12-13 (日)",
+      "match": "A千葉 vs 仙台",
+      "venue": "ちばぎんアリーナ",
+      "crew": "漆間 大吾 ／ 秋山 厚志 ／ 赤星 隆幸",
+      "groups": [
+        "urushima"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506654",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506649&tab=4"
+    },
     {
       "key": "506641",
       "league": "B.PREMIER",
@@ -49,7 +69,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506641",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506654",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506641&tab=4"
     },
     {
@@ -69,7 +89,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506640",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506654",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506640&tab=4"
     },
     {

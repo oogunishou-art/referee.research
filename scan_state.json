@@ -5507,17 +5507,17 @@
     },
     "wl:8047": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8048": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8049": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8050": {
@@ -5997,17 +5997,17 @@
     },
     "wl:8145": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ フューチャー"
     },
     "wl:8146": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ フューチャー"
     },
     "wl:8147": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ フューチャー"
     },
     "wl:8148": {
@@ -10711,7 +10711,7 @@
     },
     "bl:506654": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10725,7 +10725,7 @@
     },
     "bl:506656": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10739,7 +10739,7 @@
     },
     "bl:506646": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10749,11 +10749,11 @@
       ],
       "m": "秋田 vs 千葉J",
       "v": "CNAアリーナ☆あきた",
-      "live": "507459"
+      "live": "506646"
     },
     "bl:506649": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10767,7 +10767,7 @@
     },
     "bl:506651": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10781,7 +10781,7 @@
     },
     "bl:506652": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10795,7 +10795,7 @@
     },
     "bl:506655": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10809,7 +10809,7 @@
     },
     "bl:506647": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10819,11 +10819,11 @@
       ],
       "m": "茨城 vs 川崎",
       "v": "アダストリアみとアリーナ",
-      "live": "507475"
+      "live": "506647"
     },
     "bl:506648": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10837,7 +10837,7 @@
     },
     "bl:506650": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10851,7 +10851,7 @@
     },
     "bl:506653": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10865,7 +10865,7 @@
     },
     "bl:506657": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10879,7 +10879,7 @@
     },
     "bl:506658": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -10893,7 +10893,7 @@
     },
     "bl:507456": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10907,7 +10907,7 @@
     },
     "bl:507454": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10921,7 +10921,7 @@
     },
     "bl:507458": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10935,7 +10935,7 @@
     },
     "bl:507464": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10949,7 +10949,7 @@
     },
     "bl:507466": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10963,7 +10963,7 @@
     },
     "bl:507468": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10977,7 +10977,7 @@
     },
     "bl:507470": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -10991,7 +10991,7 @@
     },
     "bl:507472": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -11005,7 +11005,7 @@
     },
     "bl:507474": {
       "d": "2026-12-13",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -11108,14 +11108,12 @@
     "bl:507460": {
       "d": "2026-12-15",
       "done": false,
-      "lg": "B.ONE",
-      "hint": true
+      "lg": "B.ONE"
     },
     "bl:507476": {
       "d": "2026-12-15",
       "done": false,
-      "lg": "B.ONE",
-      "hint": true
+      "lg": "B.ONE"
     },
     "bl:507497": {
       "d": "2026-12-16",
@@ -11180,9 +11178,9 @@
     "wl:8210": 3,
     "wl:8211": 3
   },
-  "bl_full_scan": "2026-12-14",
+  "bl_full_scan": "2026-12-15",
   "wl_max_seen": 8221,
-  "last_run": "2026-12-14T19:05:09+09:00",
-  "wl_complete_on": "2026-12-14",
+  "last_run": "2026-12-15T08:08:55+09:00",
+  "wl_complete_on": "2026-12-15",
   "refs_version": 1
 }

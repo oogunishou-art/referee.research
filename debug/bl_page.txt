@@ -1,8 +1,8 @@
-# ID=bl:506670
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506670&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/16 琉球 VS 宇都宮 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:506676
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506676&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/18 大阪 VS 宇都宮 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-16T18:54:52+09:00
+# 取得: 2026-12-17T01:12:14+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,91 +22,28 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/16 琉球 VS 宇都宮
-B.PREMIER
-B.ONE
-B.NEXT
-19:05
-仙台
--
-北海道
--
-19:05
-千葉J
--
-名古屋D
--
-19:05
-東京SR
--
-佐賀
--
-19:05
-横浜BC
--
-広島
--
-19:05
-三遠
--
-秋田
--
-19:05
-滋賀
--
-茨城
--
-19:05
-大阪
--
-富山
--
-19:05
-神戸
--
-島根
--
-19:05
-長崎
--
-A千葉
--
-19:15
-京都
--
-群馬
--
-19:35
-三河
--
-A東京
--
-19:35
-琉球
--
-宇都宮
--
-2026.12.16（水）
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/18 大阪 VS 宇都宮
+2026.12.18（金）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-琉球ゴールデンキングス
+大阪エヴェッサ
 
-B.PREMIER｜西地区 6位
+B.PREMIER｜西地区 12位
 --
 HOME
 
-沖縄県｜沖アリ
+大阪府｜おおきに
 
-19:35 TIP OFF
+19:05 TIP OFF
 
 VS
 
 宇都宮ブレックス
 
-B.PREMIER｜東地区 9位
+B.PREMIER｜東地区 10位
 --
 AWAY
-会場：沖縄サントリーアリーナ
+会場：おおきにアリーナ舞洲
 
 チケット購入
 試合情報
@@ -115,7 +52,6 @@ SHARE ON :
 
 放送予定
 バスケットLIVE
-ラジオ沖縄
 Amazon Prime Video
 DAZN
 U-NEXT
@@ -128,7 +64,7 @@ U-NEXT
 テキスト速報
 ボックススコア
 関連リンク
-琉球ゴールデンキングス
+大阪エヴェッサ
 HOME
 宇都宮ブレックス
 AWAY

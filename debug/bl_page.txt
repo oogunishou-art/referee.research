@@ -1,8 +1,8 @@
-# ID=bl:507497
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507497&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/18 福岡 VS 福島 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:506670
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506670&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/16 琉球 VS 宇都宮 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-16T01:08:52+09:00
+# 取得: 2026-12-16T10:25:06+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,7 +22,7 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/18 福岡 VS 福島
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/16 琉球 VS 宇都宮
 B.PREMIER
 B.ONE
 B.NEXT
@@ -86,27 +86,27 @@ A東京
 -
 宇都宮
 -
-2026.12.18（金）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
+2026.12.16（水）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-ライジングゼファー福岡
+琉球ゴールデンキングス
 
-B.ONE｜南地区 2位
+B.PREMIER｜西地区 6位
 --
 HOME
 
-福岡県｜久留米
+沖縄県｜沖アリ
 
-19:05 TIP OFF
+19:35 TIP OFF
 
 VS
 
-福島ファイヤーボンズ
+宇都宮ブレックス
 
-B.ONE｜北地区 3位
+B.PREMIER｜東地区 9位
 --
 AWAY
-会場：久留米アリーナ
+会場：沖縄サントリーアリーナ
 
 チケット購入
 試合情報
@@ -115,6 +115,8 @@ SHARE ON :
 
 放送予定
 バスケットLIVE
+ラジオ沖縄
+Amazon Prime Video
 DAZN
 U-NEXT
 クラブデータ
@@ -126,9 +128,9 @@ U-NEXT
 テキスト速報
 ボックススコア
 関連リンク
-ライジングゼファー福岡
+琉球ゴールデンキングス
 HOME
-福島ファイヤーボンズ
+宇都宮ブレックス
 AWAY
 おすすめコンテンツ​
 
@@ -158,6 +160,12 @@ B.LEAGUEプライバシーポリシー
 利用規約
 Cookie設定
 令和3年度スポーツ庁補助事業
+
+B.LEAGUE公式アプリ
+
+B.LEAGUE公式アプリで、もっと便利に！
+チケット購入や最新情報をチェック
+
 バスケットボール・コーポレーション株式会社
 公益財団法人日本バスケットボール協会（JBA）
 公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ（コーポレートサイト）

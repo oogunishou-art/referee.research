@@ -1,8 +1,8 @@
-# ID=bl:506670
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506670&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/16 琉球 VS 宇都宮 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-17T23:41:26+09:00
+# ID=bl:507497
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507497&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/18 福岡 VS 福島 | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2026-12-18T00:54:54+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,48 +22,46 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/16 琉球 VS 宇都宮
-2026.12.16（水）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦 2026/12/18 福岡 VS 福島
+B.PREMIER
+B.ONE
+B.NEXT
+19:05
+福岡
+-
+福島
+-
+2026.12.18（金）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦
 
-琉球ゴールデンキングス
+ライジングゼファー福岡
 
-B.PREMIER｜西地区 6位
-72
+B.ONE｜南地区 2位
+--
 HOME
 
-沖縄県｜沖アリ
+福岡県｜久留米
 
-19:35 TIP OFF
+19:05 TIP OFF
 
-16
-1Q
-16
-17
-2Q
-17
-18
-3Q
-20
-21
-4Q
-17
+VS
 
-FINAL
+福島ファイヤーボンズ
 
-宇都宮ブレックス
-
-B.PREMIER｜東地区 10位
-70
+B.ONE｜北地区 3位
+--
 AWAY
-会場：沖縄サントリーアリーナ
-人数：8477人
-レフェリー：大河原 則人／柳田 雅人／石嶺 良方
-ハイライト
+会場：久留米アリーナ
+
+チケット購入
 試合情報
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -73,16 +71,10 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-琉球ゴールデンキングス
+ライジングゼファー福岡
 HOME
-
-試合レポート
-
-宇都宮ブレックス
+福島ファイヤーボンズ
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

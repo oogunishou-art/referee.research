@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-18T10:35:35+09:00",
+  "updated": "2026-12-18T20:30:41+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,46 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506674",
+      "league": "B.PREMIER",
+      "date": "2026-12-18 (金)",
+      "match": "三遠 vs 名古屋D",
+      "venue": "豊橋市総合体育館",
+      "crew": "加藤 誉樹 ／ 中川 行臣 ／ 松井 龍斗",
+      "groups": [
+        "kato"
+      ],
+      "hits": {
+        "kato": [
+          "加藤 誉樹"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506672",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506674&tab=4"
+    },
+    {
+      "key": "506672",
+      "league": "B.PREMIER",
+      "date": "2026-12-18 (金)",
+      "match": "千葉J vs 横浜BC",
+      "venue": "LaLa arena TOKYO-BAY",
+      "crew": "漆間 大吾 ／ 石田 祐二 ／ 遠藤 大輔",
+      "groups": [
+        "urushima"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506672",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506672&tab=4"
+    },
     {
       "key": "506668",
       "league": "B.PREMIER",

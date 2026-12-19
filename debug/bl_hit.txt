@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506681&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/19 三遠 VS 名古屋D | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-20T00:09:26+09:00
+# 取得: 2026-12-20T01:16:03+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,51 +26,66 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-A千葉
-78
-滋賀
-101
-FINAL
-広島
-101
-信州
-55
-FINAL
-佐賀
-68
-京都
-91
-FINAL
-三遠
-87
-名古屋D
-96
-FINAL
+12:05
+大阪
+-
+宇都宮
+-
+14:05
 北海道
-92
+-
 川崎
-81
-FINAL
+-
+14:05
+A千葉
+-
+滋賀
+-
+14:05
+千葉J
+-
+横浜BC
+-
+14:05
+富山
+-
+長崎
+-
+14:05
+広島
+-
+信州
+-
+14:05
+佐賀
+-
+京都
+-
+15:05
 茨城
-90
+-
 秋田
-69
-FINAL
+-
+15:05
 群馬
-109
+-
 東京SR
-87
-FINAL
+-
+15:05
 A東京
-73
+-
 仙台
-75
-FINAL
+-
+15:05
+三河
+-
+島根
+-
+18:05
 琉球
-80
+-
 神戸
-65
+-
 2026.12.19（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -107,7 +122,7 @@ AWAY
 会場：豊橋市総合体育館
 人数：4610人
 レフェリー：加藤 誉樹／中川 行臣／松井 龍斗
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

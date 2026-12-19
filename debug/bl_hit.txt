@@ -1,8 +1,8 @@
-# ID=bl:506674
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506674&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/18 三遠 VS 名古屋D | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-19T10:28:52+09:00
+# ID=bl:506681
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506681&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/19 三遠 VS 名古屋D | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506684/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
+# 取得: 2026-12-19T19:57:01+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,92 +22,92 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/18 三遠 VS 名古屋D
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/19 三遠 VS 名古屋D
 B.PREMIER
 B.ONE
 B.NEXT
-14:05
-A千葉
--
-滋賀
--
-14:05
-広島
--
-信州
--
-14:05
-佐賀
--
-京都
--
-15:00
-三遠
--
-名古屋D
--
-15:05
-北海道
--
-川崎
--
-15:05
-茨城
--
-秋田
--
-15:05
-群馬
--
-東京SR
--
-17:05
-A東京
--
-仙台
--
-18:05
+4Q 残り9:19
 琉球
--
+61
 神戸
--
-2026.12.18（金）
+51
+FINAL
+A千葉
+78
+滋賀
+101
+FINAL
+広島
+101
+信州
+55
+FINAL
+佐賀
+68
+京都
+91
+FINAL
+三遠
+87
+名古屋D
+96
+FINAL
+北海道
+92
+川崎
+81
+FINAL
+茨城
+90
+秋田
+69
+FINAL
+群馬
+109
+東京SR
+87
+FINAL
+A東京
+73
+仙台
+75
+2026.12.19（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
 三遠ネオフェニックス
 
 B.PREMIER｜西地区 3位
-86
+87
 HOME
 
 愛知県｜豊橋
 
-19:05 TIP OFF
+15:00 TIP OFF
 
-26
+29
 1Q
-31
+26
 19
 2Q
-19
-21
-3Q
-19
 20
-4Q
+10
+3Q
 24
+29
+4Q
+26
 
 FINAL
 
 名古屋ダイヤモンドドルフィンズ
 
 B.PREMIER｜西地区 1位
-93
+96
 AWAY
 会場：豊橋市総合体育館
-人数：4045人
+人数：4610人
 レフェリー：加藤 誉樹／中川 行臣／松井 龍斗
-ハイライト
+見逃し配信
 試合情報
 
 SHARE ON :

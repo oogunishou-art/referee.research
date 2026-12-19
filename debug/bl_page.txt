@@ -1,8 +1,8 @@
 # ID=bl:507945
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=507945&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/19 山口 VS 湘南 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-19T10:27:19+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506684/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
+# 取得: 2026-12-19T19:55:34+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,39 +26,51 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-15:05
+FINAL
 山口
--
+71
 湘南
--
+86
 2026.12.19（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
 
 山口パッツファイブ
 
 B.NEXT ｜3位
---
+71
 HOME
 
 山口県｜俵田
 
 15:05 TIP OFF
 
-VS
+13
+1Q
+16
+16
+2Q
+23
+25
+3Q
+26
+17
+4Q
+21
+
+FINAL
 
 ウォルガ湘南
 
 B.NEXT ｜1位
---
+86
 AWAY
 会場：俵田翁記念体育館
-
-チケット購入
+人数：1688人
+レフェリー：佐藤 慎士／金岩 貴之／大嶋 将之
+見逃し配信
 
 SHARE ON :
 
-放送予定
-バスケットLIVE
 クラブデータ
 試合レポート
 テキスト速報
@@ -70,8 +82,14 @@ SHARE ON :
 関連リンク
 山口パッツファイブ
 HOME
+
+試合レポート
+
 ウォルガ湘南
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

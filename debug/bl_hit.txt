@@ -1,8 +1,8 @@
 # ID=bl:506681
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506681&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/19 三遠 VS 名古屋D | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/lives/506684/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_033']
-# 取得: 2026-12-19T19:57:01+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-19T22:42:24+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,11 +26,6 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-4Q 残り9:19
-琉球
-61
-神戸
-51
 FINAL
 A千葉
 78
@@ -71,12 +66,17 @@ A東京
 73
 仙台
 75
+FINAL
+琉球
+80
+神戸
+65
 2026.12.19（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
 三遠ネオフェニックス
 
-B.PREMIER｜西地区 3位
+B.PREMIER｜西地区 5位
 87
 HOME
 

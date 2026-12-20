@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-20T10:17:15+09:00",
+  "updated": "2026-12-20T20:03:25+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,66 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506690",
+      "league": "B.PREMIER",
+      "date": "2026-12-20 (日)",
+      "match": "A東京 vs 仙台",
+      "venue": "TOYOTA ARENA TOKYO",
+      "crew": "橋本 恵一 ／ 内田 祥平 ／ 大井 陽平",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "橋本 恵一"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506696",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506690&tab=4"
+    },
+    {
+      "key": "506689",
+      "league": "B.PREMIER",
+      "date": "2026-12-20 (日)",
+      "match": "千葉J vs 横浜BC",
+      "venue": "LaLa arena TOKYO-BAY",
+      "crew": "漆間 大吾 ／ 蒲 健一 ／ 遠藤 大輔",
+      "groups": [
+        "urushima"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506696",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506689&tab=4"
+    },
+    {
+      "key": "506685",
+      "league": "B.PREMIER",
+      "date": "2026-12-20 (日)",
+      "match": "北海道 vs 川崎",
+      "venue": "北海きたえーる",
+      "crew": "大河原 則人 ／ 豊田 康平 ／ 高橋 伸禎",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506696",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506685&tab=4"
+    },
     {
       "key": "506681",
       "league": "B.PREMIER",
@@ -49,7 +109,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506681",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506696",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506681&tab=4"
     },
     {
@@ -69,7 +129,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506680",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506696",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506680&tab=4"
     },
     {
@@ -89,7 +149,7 @@
       },
       "status": "final",
       "verified": true,
-      "live_url": "https://basketball.mb.softbank.jp/lives/506677",
+      "live_url": "https://basketball.mb.softbank.jp/lives/506696",
       "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506677&tab=4"
     },
     {

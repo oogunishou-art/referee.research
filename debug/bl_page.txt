@@ -1,8 +1,8 @@
-# ID=bl:507946
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507946&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/20 山口 VS 湘南 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-20T22:52:20+09:00
+# ID=bl:507947
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507947&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/21 品川 VS 三重 | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2026-12-21T00:20:41+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,55 +22,43 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/20 山口 VS 湘南
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/21 品川 VS 三重
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-山口
-71
-湘南
-75
-2026.12.20（日）
+19:05
+品川
+-
+三重
+-
+2026.12.21（月）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
 
-山口パッツファイブ
+しながわシティバスケットボールクラブ
 
-B.NEXT ｜3位
-71
+B.NEXT ｜2位
+--
 HOME
 
-山口県｜俵田
+東京都｜代々木２
 
-14:05 TIP OFF
+19:05 TIP OFF
 
-23
-1Q
-18
-21
-2Q
-17
-18
-3Q
-26
-9
-4Q
-14
+VS
 
-FINAL
+ヴィアティン三重
 
-ウォルガ湘南
-
-B.NEXT ｜1位
-75
+B.NEXT ｜4位
+--
 AWAY
-会場：俵田翁記念体育館
-人数：1914人
-レフェリー：佐藤 慎士／金岩 貴之／大嶋 将之
-見逃し配信
+会場：国立代々木競技場 第二体育館
+
+チケット購入
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
 クラブデータ
 試合レポート
 テキスト速報
@@ -80,16 +68,10 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-山口パッツファイブ
+しながわシティバスケットボールクラブ
 HOME
-
-試合レポート
-
-ウォルガ湘南
+ヴィアティン三重
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

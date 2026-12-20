@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506690&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/20 A東京 VS 仙台 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-20T22:53:59+09:00
+# 取得: 2026-12-21T00:23:12+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,66 +26,11 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-大阪
-73
-宇都宮
-69
-FINAL
-北海道
-102
-川崎
-89
-FINAL
-A千葉
-77
-滋賀
-89
-FINAL
-千葉J
-69
-横浜BC
-61
-FINAL
-富山
-59
-長崎
-101
-FINAL
-広島
-92
-信州
-74
-FINAL
-佐賀
-75
-京都
-73
-FINAL
-茨城
-66
-秋田
-61
-FINAL
-群馬
-81
-東京SR
-91
-FINAL
-A東京
-94
-仙台
-74
-FINAL
-三河
-70
-島根
-71
-FINAL
-琉球
-79
-神戸
-70
+19:05
+品川
+-
+三重
+-
 2026.12.20（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -122,7 +67,7 @@ AWAY
 会場：TOYOTA ARENA TOKYO
 人数：8408人
 レフェリー：橋本 恵一／内田 祥平／大井 陽平
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

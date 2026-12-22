@@ -1,8 +1,8 @@
-# ID=bl:507949
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507949&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/25 湘南 VS 品川 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-23T00:23:32+09:00
+# ID=bl:507948
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507948&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/22 品川 VS 三重 | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-23T01:57:32+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,36 +22,47 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/25 湘南 VS 品川
-2026.12.25（金）
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/22 品川 VS 三重
+2026.12.22（火）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
-
-ウォルガ湘南
-
-B.NEXT ｜1位
---
-HOME
-
-神奈川県｜秩父宮
-
-19:05 TIP OFF
-
-VS
 
 しながわシティバスケットボールクラブ
 
 B.NEXT ｜2位
---
-AWAY
-会場：秩父宮記念体育館
+84
+HOME
 
-チケット購入
-試合情報
+東京都｜代々木２
+
+19:05 TIP OFF
+
+15
+1Q
+32
+18
+2Q
+16
+29
+3Q
+21
+22
+4Q
+30
+
+FINAL
+
+ヴィアティン三重
+
+B.NEXT ｜4位
+99
+AWAY
+会場：国立代々木競技場 第二体育館
+人数：1183人
+レフェリー：神 魁杜／上田 篤拓／土門 亮太
+ハイライト
 
 SHARE ON :
 
-放送予定
-バスケットLIVE
 クラブデータ
 試合レポート
 テキスト速報
@@ -61,10 +72,16 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-ウォルガ湘南
-HOME
 しながわシティバスケットボールクラブ
+HOME
+
+試合レポート
+
+ヴィアティン三重
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

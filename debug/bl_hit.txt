@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506698&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/25 宇都宮 VS 神戸 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-26T00:20:57+09:00
+# 取得: 2026-12-26T01:43:22+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,16 +26,61 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-北海道
-83
-群馬
-81
-FINAL
-宇都宮
-84
-神戸
-80
+13:05
+信州
+-
+長崎
+-
+13:10
+島根
+-
+佐賀
+-
+14:05
+A千葉
+-
+A東京
+-
+14:05
+秋田
+-
+富山
+-
+14:05
+名古屋D
+-
+大阪
+-
+14:05
+滋賀
+-
+広島
+-
+15:05
+横浜BC
+-
+仙台
+-
+16:05
+京都
+-
+琉球
+-
+17:05
+東京SR
+-
+茨城
+-
+17:05
+川崎
+-
+千葉J
+-
+17:05
+三河
+-
+三遠
+-
 2026.12.25（金）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -72,7 +117,7 @@ AWAY
 会場：とちぎん・ブレックスアリーナ宇都宮
 人数：4347人
 レフェリー：有澤 重行／豊田 康平／高城 邦弘
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

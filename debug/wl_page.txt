@@ -1,8 +1,8 @@
-# ID=wl:8157
-# URL=https://www.wjbl.org/schedule_result/detail/boxscore/?locale=SP&command=boxscore&schedule_id=8157
+# ID=wl:8156
+# URL=https://www.wjbl.org/schedule_result/detail/boxscore/?locale=SP&command=boxscore&schedule_id=8156
 # TITLE=スケジュール詳細 | WJBL（バスケットボール女子日本リーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/lives/110219?utm_source=wleague&utm_medium=gtog&utm_campaign=wleague_gtog_001']
-# 取得: 2026-12-26T06:23:20+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/lives/110220?utm_source=wleague&utm_medium=gtog&utm_campaign=wleague_gtog_001']
+# 取得: 2026-12-26T11:27:35+09:00
 
 WJBL（バスケットボール女子日本リーグ）公式サイト
 TOP
@@ -24,34 +24,32 @@ TOP
 
 26-27 Wリーグ レギュラーシーズン フューチャー
 
-東京羽田
+新潟
 
 -
 
-アランマーレ
+三菱電機
 
-会場：EBARA WAVE アリーナおおた
+会場：シティホールプラザ アオーレ長岡
 
-●車での来場：　不可
-●飲食可否：　可
+●車での来場： 不可
+●飲食可否： 可
 ●飲食出店：　あり
-●シャトルバス運行：　なし
-●来場者プレゼント：　なし
+●シャトルバス運行： なし
+●来場者プレゼント：　あり　マッチデープログラム
 ●Ｗ公式グッズ：　なし
 ●チームグッズ：　あり
-●その他グッズ：　あり
+●その他グッズ：なし
 ●ファンサービス：　なし
-●その他：　ハーフタイムショー「チア パフォーマンス」
-●エキシビションゲーム：　16:15～ ミニバス男子　・　16:55～ ミニバス女子
-
-●クラブヴィッキーズ先行入場有り（16:00～）
+●その他：13:05～　B.ONE「新潟アルビレックスＢＢ vs 東京八王子ビートレインズ」開催
+●エキシビションゲーム：なし
 
 TEAM	1st	2nd	3rd	4th	TOT
 
-東京羽田ヴィッキーズ
+新潟アルビレックスBBラビッツ
 	-	-	-	-	-
 
-プレステージインターナショナル アランマーレ
+三菱電機 コアラーズ
 	-	-	-	-	-
 LIVE
 チケット/体育館

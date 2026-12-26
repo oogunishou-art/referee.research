@@ -1,8 +1,8 @@
 # ID=bl:507951
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=507951&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/26 三重 VS 山口 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-26T11:27:59+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-26T20:49:39+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,44 +26,56 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-14:05
+FINAL
 三重
--
+87
 山口
--
-15:05
+100
+FINAL
 湘南
--
+83
 品川
--
+70
 2026.12.26（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
 
 ヴィアティン三重
 
 B.NEXT ｜4位
---
+87
 HOME
 
 三重県｜AGF
 
 14:05 TIP OFF
 
-VS
+13
+1Q
+21
+23
+2Q
+30
+27
+3Q
+28
+24
+4Q
+21
+
+FINAL
 
 山口パッツファイブ
 
 B.NEXT ｜3位
---
+100
 AWAY
 会場：AGF鈴鹿体育館
-
-チケット購入
+人数：547人
+レフェリー：茅野 修司／土江 翔平／伊藤 拓未
+見逃し配信
 
 SHARE ON :
 
-放送予定
-バスケットLIVE
 クラブデータ
 試合レポート
 テキスト速報
@@ -75,8 +87,14 @@ SHARE ON :
 関連リンク
 ヴィアティン三重
 HOME
+
+試合レポート
+
 山口パッツファイブ
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

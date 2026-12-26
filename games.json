@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-26T11:29:43+09:00",
+  "updated": "2026-12-26T20:52:10+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,66 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "507951",
+      "league": "B.NEXT",
+      "date": "2026-12-26 (土)",
+      "match": "三重 vs 山口",
+      "venue": "AGF鈴鹿体育館",
+      "crew": "茅野 修司 ／ 土江 翔平 ／ 伊藤 拓未",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "土江 翔平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507951",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507951&tab=4"
+    },
+    {
+      "key": "506707",
+      "league": "B.PREMIER",
+      "date": "2026-12-26 (土)",
+      "match": "滋賀 vs 広島",
+      "venue": "滋賀ダイハツアリーナ",
+      "crew": "加藤 誉樹 ／ 北沢 岳夫 ／ 和田 敏文",
+      "groups": [
+        "kato"
+      ],
+      "hits": {
+        "kato": [
+          "加藤 誉樹"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506707",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506707&tab=4"
+    },
+    {
+      "key": "506704",
+      "league": "B.PREMIER",
+      "date": "2026-12-26 (土)",
+      "match": "信州 vs 長崎",
+      "venue": "ホワイトリング",
+      "crew": "漆間 大吾 ／ 石田 祐二 ／ 山本 雄大",
+      "groups": [
+        "urushima"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506704",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506704&tab=4"
+    },
     {
       "key": "506698",
       "league": "B.PREMIER",

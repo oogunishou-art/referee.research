@@ -1,8 +1,8 @@
-# ID=bl:506698
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506698&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/25 宇都宮 VS 神戸 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:507951
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507951&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/26 三重 VS 山口 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-26T11:29:36+09:00
+# 取得: 2026-12-26T20:49:39+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,103 +22,57 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/25 宇都宮 VS 神戸
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/26 三重 VS 山口
 B.PREMIER
 B.ONE
 B.NEXT
-13:05
-信州
--
-長崎
--
-13:10
-島根
--
-佐賀
--
-14:05
-A千葉
--
-A東京
--
-14:05
-秋田
--
-富山
--
-14:05
-名古屋D
--
-大阪
--
-14:05
-滋賀
--
-広島
--
-15:05
-横浜BC
--
-仙台
--
-16:05
-京都
--
-琉球
--
-17:05
-東京SR
--
-茨城
--
-17:05
-川崎
--
-千葉J
--
-17:05
-三河
--
-三遠
--
-2026.12.25（金）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
+FINAL
+三重
+87
+山口
+100
+FINAL
+湘南
+83
+品川
+70
+2026.12.26（土）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
 
-宇都宮ブレックス
+ヴィアティン三重
 
-B.PREMIER｜東地区 9位
-84
+B.NEXT ｜4位
+87
 HOME
 
-栃木県｜ブレアリ
+三重県｜AGF
 
-19:05 TIP OFF
+14:05 TIP OFF
 
-26
-1Q
-25
-21
-2Q
-11
-24
-3Q
-20
 13
-4Q
+1Q
+21
+23
+2Q
+30
+27
+3Q
+28
 24
+4Q
+21
 
 FINAL
 
-神戸ストークス
+山口パッツファイブ
 
-B.PREMIER｜西地区 11位
-80
+B.NEXT ｜3位
+100
 AWAY
-会場：とちぎん・ブレックスアリーナ宇都宮
-人数：4347人
-レフェリー：有澤 重行／豊田 康平／高城 邦弘
-ハイライト
-試合情報
+会場：AGF鈴鹿体育館
+人数：547人
+レフェリー：茅野 修司／土江 翔平／伊藤 拓未
+見逃し配信
 
 SHARE ON :
 
@@ -131,12 +85,12 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-宇都宮ブレックス
+ヴィアティン三重
 HOME
 
 試合レポート
 
-神戸ストークス
+山口パッツファイブ
 AWAY
 
 試合レポート

@@ -5562,22 +5562,22 @@
     },
     "wl:8058": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8059": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8060": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8061": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ プレミア"
     },
     "wl:8062": {
@@ -6047,17 +6047,17 @@
     },
     "wl:8155": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ フューチャー"
     },
     "wl:8156": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ フューチャー"
     },
     "wl:8157": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "Wリーグ フューチャー"
     },
     "wl:8158": {
@@ -12050,7 +12050,7 @@
     },
     "bl:506704": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12064,7 +12064,7 @@
     },
     "bl:506709": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12078,7 +12078,7 @@
     },
     "bl:506699": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12092,7 +12092,7 @@
     },
     "bl:506700": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12106,7 +12106,7 @@
     },
     "bl:506706": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12120,7 +12120,7 @@
     },
     "bl:506707": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12134,7 +12134,7 @@
     },
     "bl:506703": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12148,7 +12148,7 @@
     },
     "bl:506708": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12162,7 +12162,7 @@
     },
     "bl:506701": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12176,7 +12176,7 @@
     },
     "bl:506702": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12190,7 +12190,7 @@
     },
     "bl:506705": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.PREMIER",
       "rv": 1,
       "refs": [
@@ -12204,7 +12204,7 @@
     },
     "bl:507507": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12218,7 +12218,7 @@
     },
     "bl:507511": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12232,7 +12232,7 @@
     },
     "bl:507517": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12246,7 +12246,7 @@
     },
     "bl:507520": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12260,7 +12260,7 @@
     },
     "bl:507521": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12274,7 +12274,7 @@
     },
     "bl:507501": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12288,7 +12288,7 @@
     },
     "bl:507503": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12302,7 +12302,7 @@
     },
     "bl:507505": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12316,7 +12316,7 @@
     },
     "bl:507509": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12330,7 +12330,7 @@
     },
     "bl:507513": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12344,7 +12344,7 @@
     },
     "bl:507515": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.ONE",
       "rv": 1,
       "refs": [
@@ -12358,7 +12358,7 @@
     },
     "bl:507951": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.NEXT",
       "rv": 1,
       "refs": [
@@ -12372,7 +12372,7 @@
     },
     "bl:507950": {
       "d": "2026-12-26",
-      "done": false,
+      "done": true,
       "lg": "B.NEXT",
       "rv": 1,
       "refs": [
@@ -12721,46 +12721,39 @@
       "live": "507952"
     },
     "bl:506723": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     },
     "bl:506724": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     },
     "bl:506725": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     },
     "bl:506726": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     },
     "bl:506727": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     },
     "bl:506729": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     },
     "bl:506728": {
-      "d": "2026-12-28",
+      "d": "2026-12-30",
       "done": false,
-      "lg": "B.PREMIER",
-      "hint": true
+      "lg": "B.PREMIER"
     }
   },
   "retry": {
@@ -12789,9 +12782,9 @@
     "wl:8210": 3,
     "wl:8211": 3
   },
-  "bl_full_scan": "2026-12-27",
+  "bl_full_scan": "2026-12-28",
   "wl_max_seen": 8221,
-  "last_run": "2026-12-27T23:59:37+09:00",
-  "wl_complete_on": "2026-12-27",
+  "last_run": "2026-12-28T01:30:47+09:00",
+  "wl_complete_on": "2026-12-28",
   "refs_version": 1
 }

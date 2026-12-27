@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=507952&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/27 三重 VS 山口 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-27T23:54:35+09:00
+# 取得: 2026-12-28T01:24:06+09:00
 
 SDGs等への取り組み
 グッズ
@@ -23,14 +23,6 @@ B.LEAGUE
 
 チケット購入
 日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/27 三重 VS 山口
-B.PREMIER
-B.ONE
-B.NEXT
-FINAL
-三重
-90
-山口
-119
 2026.12.27（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
 
@@ -67,7 +59,7 @@ AWAY
 会場：AGF鈴鹿体育館
 人数：579人
 レフェリー：茅野 修司／土江 翔平／伊藤 拓未
-見逃し配信
+ハイライト
 
 SHARE ON :
 

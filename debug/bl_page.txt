@@ -1,8 +1,8 @@
-# ID=bl:507952
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507952&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/27 三重 VS 山口 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-27T23:54:35+09:00
+# ID=bl:506729
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506729&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 琉球 VS 三河 | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2026-12-28T01:23:19+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,55 +22,39 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/27 三重 VS 山口
-B.PREMIER
-B.ONE
-B.NEXT
-FINAL
-三重
-90
-山口
-119
-2026.12.27（日）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 琉球 VS 三河
+2026.12.30（水）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-ヴィアティン三重
+琉球ゴールデンキングス
 
-B.NEXT ｜4位
-90
+B.PREMIER｜西地区 6位
+--
 HOME
 
-三重県｜AGF
+沖縄県｜沖アリ
 
 14:05 TIP OFF
 
-24
-1Q
-25
-24
-2Q
-38
-20
-3Q
-22
-22
-4Q
-34
+VS
 
-FINAL
+シーホース三河
 
-山口パッツファイブ
-
-B.NEXT ｜3位
-119
+B.PREMIER｜西地区 5位
+--
 AWAY
-会場：AGF鈴鹿体育館
-人数：579人
-レフェリー：茅野 修司／土江 翔平／伊藤 拓未
-見逃し配信
+会場：沖縄サントリーアリーナ
+
+チケット購入
+試合情報
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
+Amazon Prime Video
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -80,16 +64,10 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-ヴィアティン三重
+琉球ゴールデンキングス
 HOME
-
-試合レポート
-
-山口パッツファイブ
+シーホース三河
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

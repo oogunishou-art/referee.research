@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-27T10:47:48+09:00",
+  "updated": "2026-12-27T21:00:56+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,86 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "507952",
+      "league": "B.NEXT",
+      "date": "2026-12-27 (日)",
+      "match": "三重 vs 山口",
+      "venue": "AGF鈴鹿体育館",
+      "crew": "茅野 修司 ／ 土江 翔平 ／ 伊藤 拓未",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "土江 翔平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/507952",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=507952&tab=4"
+    },
+    {
+      "key": "506720",
+      "league": "B.PREMIER",
+      "date": "2026-12-27 (日)",
+      "match": "滋賀 vs 広島",
+      "venue": "滋賀ダイハツアリーナ",
+      "crew": "加藤 誉樹 ／ 北沢 岳夫 ／ 和田 敏文",
+      "groups": [
+        "kato"
+      ],
+      "hits": {
+        "kato": [
+          "加藤 誉樹"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506720",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506720&tab=4"
+    },
+    {
+      "key": "506717",
+      "league": "B.PREMIER",
+      "date": "2026-12-27 (日)",
+      "match": "信州 vs 長崎",
+      "venue": "ホワイトリング",
+      "crew": "漆間 大吾 ／ 石田 祐二 ／ 山本 雄大",
+      "groups": [
+        "urushima"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506717",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506717&tab=4"
+    },
+    {
+      "key": "506712",
+      "league": "B.PREMIER",
+      "date": "2026-12-27 (日)",
+      "match": "宇都宮 vs 神戸",
+      "venue": "とちぎん・ブレックスアリーナ宇都宮",
+      "crew": "有澤 重行 ／ 豊田 康平 ／ 東條 輝正",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506712",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506712&tab=4"
+    },
     {
       "key": "507951",
       "league": "B.NEXT",

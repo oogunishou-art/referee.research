@@ -1,8 +1,8 @@
 # ID=bl:506729
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506729&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 琉球 VS 三河 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2026-12-30T11:50:20+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2026-12-30T21:59:48+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,73 +26,85 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-14:05
+FINAL
 富山
--
+87
 三遠
--
-14:05
+76
+FINAL
 信州
--
+74
 川崎
--
-14:05
+103
+FINAL
 名古屋D
--
+84
 島根
--
-14:05
+80
+FINAL
 滋賀
--
+78
 京都
--
-14:05
+79
+FINAL
 大阪
--
+67
 北海道
--
-14:05
+96
+FINAL
 琉球
--
+84
 三河
--
-19:05
+81
+FINAL
 長崎
--
+82
 秋田
--
+71
 2026.12.30（水）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
 琉球ゴールデンキングス
 
 B.PREMIER｜西地区 6位
---
+84
 HOME
 
 沖縄県｜沖アリ
 
 14:05 TIP OFF
 
-VS
+8
+1Q
+16
+18
+2Q
+18
+20
+3Q
+18
+24
+4Q
+18
+14
+OT1
+11
+
+FINAL
 
 シーホース三河
 
 B.PREMIER｜西地区 5位
---
+81
 AWAY
 会場：沖縄サントリーアリーナ
-
-チケット購入
+人数：8555人
+レフェリー：高野 晃平／冨島 健司／石嶺 良方
+見逃し配信
 試合情報
 
 SHARE ON :
 
-放送予定
-バスケットLIVE
-Amazon Prime Video
-DAZN
-U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -104,8 +116,14 @@ U-NEXT
 関連リンク
 琉球ゴールデンキングス
 HOME
+
+試合レポート
+
 シーホース三河
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

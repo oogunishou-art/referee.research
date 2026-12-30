@@ -1,8 +1,8 @@
-# ID=bl:507952
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=507952&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/27 三重 VS 山口 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:506726
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506726&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-29T03:17:32+09:00
+# 取得: 2026-12-30T22:00:02+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,44 +22,83 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦 2026/12/27 三重 VS 山口
-2026.12.27（日）
-りそなグループ B.LEAGUE 2026-27 B.LEAGUE NEXT リーグ戦
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都
+B.PREMIER
+B.ONE
+B.NEXT
+FINAL
+富山
+87
+三遠
+76
+FINAL
+信州
+74
+川崎
+103
+FINAL
+名古屋D
+84
+島根
+80
+FINAL
+滋賀
+78
+京都
+79
+FINAL
+大阪
+67
+北海道
+96
+FINAL
+琉球
+84
+三河
+81
+FINAL
+長崎
+82
+秋田
+71
+2026.12.30（水）
+りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-ヴィアティン三重
+滋賀レイクス
 
-B.NEXT ｜4位
-90
+B.PREMIER｜西地区 9位
+78
 HOME
 
-三重県｜AGF
+滋賀県｜滋賀DH
 
 14:05 TIP OFF
 
-24
-1Q
 25
+1Q
 24
+17
 2Q
-38
-20
+16
+11
 3Q
-22
-22
+20
+25
 4Q
-34
+19
 
 FINAL
 
-山口パッツファイブ
+京都ハンナリーズ
 
-B.NEXT ｜3位
-119
+B.PREMIER｜西地区 3位
+79
 AWAY
-会場：AGF鈴鹿体育館
-人数：579人
-レフェリー：茅野 修司／土江 翔平／伊藤 拓未
-ハイライト
+会場：滋賀ダイハツアリーナ
+人数：5200人
+レフェリー：漆間 大吾／豊田 康平／宇田津 浩史
+見逃し配信
+試合情報
 
 SHARE ON :
 
@@ -72,12 +111,12 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-ヴィアティン三重
+滋賀レイクス
 HOME
 
 試合レポート
 
-山口パッツファイブ
+京都ハンナリーズ
 AWAY
 
 試合レポート

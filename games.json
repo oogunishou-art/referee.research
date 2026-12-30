@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2026-12-30T11:50:41+09:00",
+  "updated": "2026-12-30T22:00:18+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,30 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506726",
+      "league": "B.PREMIER",
+      "date": "2026-12-30 (水)",
+      "match": "滋賀 vs 京都",
+      "venue": "滋賀ダイハツアリーナ",
+      "crew": "漆間 大吾 ／ 豊田 康平 ／ 宇田津 浩史",
+      "groups": [
+        "urushima",
+        "shimane"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ],
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506726",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506726&tab=4"
+    },
     {
       "key": "507952",
       "league": "B.NEXT",

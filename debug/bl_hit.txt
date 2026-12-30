@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506726&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-30T22:00:02+09:00
+# 取得: 2026-12-31T00:39:44+09:00
 
 SDGs等への取り組み
 グッズ
@@ -23,44 +23,6 @@ B.LEAGUE
 
 チケット購入
 日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都
-B.PREMIER
-B.ONE
-B.NEXT
-FINAL
-富山
-87
-三遠
-76
-FINAL
-信州
-74
-川崎
-103
-FINAL
-名古屋D
-84
-島根
-80
-FINAL
-滋賀
-78
-京都
-79
-FINAL
-大阪
-67
-北海道
-96
-FINAL
-琉球
-84
-三河
-81
-FINAL
-長崎
-82
-秋田
-71
 2026.12.30（水）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -97,7 +59,7 @@ AWAY
 会場：滋賀ダイハツアリーナ
 人数：5200人
 レフェリー：漆間 大吾／豊田 康平／宇田津 浩史
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

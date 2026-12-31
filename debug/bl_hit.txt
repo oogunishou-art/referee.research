@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506726&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2026-12-31T22:19:18+09:00
+# 取得: 2027-01-01T00:52:13+09:00
 
 SDGs等への取り組み
 グッズ
@@ -23,6 +23,24 @@ B.LEAGUE
 
 チケット購入
 日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都
+B.PREMIER
+B.ONE
+B.NEXT
+14:05
+神戸
+-
+信州
+-
+15:05
+川崎
+-
+秋田
+-
+17:05
+A東京
+-
+群馬
+-
 2026.12.30（水）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 

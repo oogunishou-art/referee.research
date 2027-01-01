@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506731&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 川崎 VS 秋田 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2027-01-01T22:50:19+09:00
+# 取得: 2027-01-02T01:12:48+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,21 +26,56 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-神戸
-88
-信州
-98
-FINAL
-川崎
-75
-秋田
-72
-FINAL
-A東京
-80
-群馬
-84
+14:05
+北海道
+-
+宇都宮
+-
+14:05
+仙台
+-
+京都
+-
+14:05
+富山
+-
+東京SR
+-
+14:05
+名古屋D
+-
+三河
+-
+14:05
+佐賀
+-
+大阪
+-
+14:05
+琉球
+-
+千葉J
+-
+15:05
+長崎
+-
+広島
+-
+15:05
+横浜BC
+-
+A千葉
+-
+15:05
+三遠
+-
+滋賀
+-
+15:05
+島根
+-
+茨城
+-
 2027.01.01（金）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -77,7 +112,7 @@ AWAY
 会場：東急ドレッセとどろきアリーナ
 人数：4433人
 レフェリー：加藤 誉樹／北沢 あや子／上西 星太
-見逃し配信
+ハイライト
 
 SHARE ON :
 

@@ -1,8 +1,8 @@
-# ID=bl:506732
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506732&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 神戸 VS 信州 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2027-01-01T22:50:14+09:00
+# ID=bl:506742
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506742&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 琉球 VS 千葉J | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2027-01-02T01:12:08+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,65 +22,92 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 神戸 VS 信州
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 琉球 VS 千葉J
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
-神戸
-88
-信州
-98
-FINAL
-川崎
-75
-秋田
-72
-FINAL
-A東京
-80
-群馬
-84
-2027.01.01（金）
+14:05
+北海道
+-
+宇都宮
+-
+14:05
+仙台
+-
+京都
+-
+14:05
+富山
+-
+東京SR
+-
+14:05
+名古屋D
+-
+三河
+-
+14:05
+佐賀
+-
+大阪
+-
+14:05
+琉球
+-
+千葉J
+-
+15:05
+長崎
+-
+広島
+-
+15:05
+横浜BC
+-
+A千葉
+-
+15:05
+三遠
+-
+滋賀
+-
+15:05
+島根
+-
+茨城
+-
+2027.01.02（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-神戸ストークス
+琉球ゴールデンキングス
 
-B.PREMIER｜西地区 11位
-88
+B.PREMIER｜西地区 5位
+--
 HOME
 
-兵庫県｜Gアリ
+沖縄県｜沖アリ
 
 14:05 TIP OFF
 
-16
-1Q
-25
-20
-2Q
-21
-29
-3Q
-27
-23
-4Q
-25
+VS
 
-FINAL
+千葉ジェッツ
 
-信州ブレイブウォリアーズ
-
-B.PREMIER｜西地区 10位
-98
+B.PREMIER｜東地区 7位
+--
 AWAY
-会場：GLION ARENA KOBE
-人数：6230人
-レフェリー：秋山 厚志／名越 龍男／大野 哲広
-見逃し配信
+会場：沖縄サントリーアリーナ
+
+チケット購入
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
+J SPORTS 3
+Amazon Prime Video
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -90,16 +117,10 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-神戸ストークス
+琉球ゴールデンキングス
 HOME
-
-試合レポート
-
-信州ブレイブウォリアーズ
+千葉ジェッツ
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

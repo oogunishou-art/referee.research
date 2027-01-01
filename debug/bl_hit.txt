@@ -1,8 +1,8 @@
-# ID=bl:506726
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506726&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:506731
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506731&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 川崎 VS 秋田 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2027-01-01T00:52:13+09:00
+# 取得: 2027-01-01T22:50:19+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,63 +22,62 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2026/12/30 滋賀 VS 京都
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 川崎 VS 秋田
 B.PREMIER
 B.ONE
 B.NEXT
-14:05
+FINAL
 神戸
--
+88
 信州
--
-15:05
+98
+FINAL
 川崎
--
+75
 秋田
--
-17:05
+72
+FINAL
 A東京
--
+80
 群馬
--
-2026.12.30（水）
+84
+2027.01.01（金）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-滋賀レイクス
+川崎ブレイブサンダース
 
-B.PREMIER｜西地区 9位
-78
+B.PREMIER｜東地区 10位
+75
 HOME
 
-滋賀県｜滋賀DH
+神奈川県｜とどろき
 
-14:05 TIP OFF
+15:05 TIP OFF
 
-25
-1Q
-24
-17
-2Q
-16
-11
-3Q
-20
-25
-4Q
 19
+1Q
+18
+20
+2Q
+17
+18
+3Q
+19
+18
+4Q
+18
 
 FINAL
 
-京都ハンナリーズ
+秋田ノーザンハピネッツ
 
-B.PREMIER｜西地区 3位
-79
+B.PREMIER｜東地区 13位
+72
 AWAY
-会場：滋賀ダイハツアリーナ
-人数：5200人
-レフェリー：漆間 大吾／豊田 康平／宇田津 浩史
-ハイライト
-試合情報
+会場：東急ドレッセとどろきアリーナ
+人数：4433人
+レフェリー：加藤 誉樹／北沢 あや子／上西 星太
+見逃し配信
 
 SHARE ON :
 
@@ -91,12 +90,12 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-滋賀レイクス
+川崎ブレイブサンダース
 HOME
 
 試合レポート
 
-京都ハンナリーズ
+秋田ノーザンハピネッツ
 AWAY
 
 試合レポート

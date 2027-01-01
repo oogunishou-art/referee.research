@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2027-01-01T11:56:38+09:00",
+  "updated": "2027-01-01T22:50:26+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,26 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506731",
+      "league": "B.PREMIER",
+      "date": "2027-01-01 (金)",
+      "match": "川崎 vs 秋田",
+      "venue": "東急ドレッセとどろきアリーナ",
+      "crew": "加藤 誉樹 ／ 北沢 あや子 ／ 上西 星太",
+      "groups": [
+        "kato"
+      ],
+      "hits": {
+        "kato": [
+          "加藤 誉樹"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506731",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506731&tab=4"
+    },
     {
       "key": "506726",
       "league": "B.PREMIER",

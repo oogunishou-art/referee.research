@@ -1,8 +1,8 @@
 # ID=bl:506732
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506732&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 神戸 VS 信州 | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
-# 取得: 2027-01-01T11:56:31+09:00
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
+# 取得: 2027-01-01T22:50:14+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,52 +26,61 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-14:05
+FINAL
 神戸
--
+88
 信州
--
-15:05
+98
+FINAL
 川崎
--
+75
 秋田
--
-17:05
+72
+FINAL
 A東京
--
+80
 群馬
--
+84
 2027.01.01（金）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
 神戸ストークス
 
 B.PREMIER｜西地区 11位
---
+88
 HOME
 
 兵庫県｜Gアリ
 
 14:05 TIP OFF
 
-VS
+16
+1Q
+25
+20
+2Q
+21
+29
+3Q
+27
+23
+4Q
+25
+
+FINAL
 
 信州ブレイブウォリアーズ
 
 B.PREMIER｜西地区 10位
---
+98
 AWAY
 会場：GLION ARENA KOBE
-
-チケット購入
+人数：6230人
+レフェリー：秋山 厚志／名越 龍男／大野 哲広
+見逃し配信
 
 SHARE ON :
 
-放送予定
-バスケットLIVE
-Amazon Prime Video
-DAZN
-U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -83,8 +92,14 @@ U-NEXT
 関連リンク
 神戸ストークス
 HOME
+
+試合レポート
+
 信州ブレイブウォリアーズ
 AWAY
+
+試合レポート
+
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE

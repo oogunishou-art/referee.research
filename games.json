@@ -23,7 +23,7 @@
       "badge": "島根"
     }
   ],
-  "updated": "2027-01-02T11:47:48+09:00",
+  "updated": "2027-01-02T21:29:24+09:00",
   "status": "ok",
   "sources": [
     "B.PREMIER",
@@ -32,6 +32,50 @@
     "Wリーグ"
   ],
   "games": [
+    {
+      "key": "506741",
+      "league": "B.PREMIER",
+      "date": "2027-01-02 (土)",
+      "match": "佐賀 vs 大阪",
+      "venue": "SAGAアリーナ",
+      "crew": "漆間 大吾 ／ 橋本 恵一 ／ 井出 啓太",
+      "groups": [
+        "urushima",
+        "shimane"
+      ],
+      "hits": {
+        "urushima": [
+          "漆間 大吾"
+        ],
+        "shimane": [
+          "橋本 恵一"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506741",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506741&tab=4"
+    },
+    {
+      "key": "506736",
+      "league": "B.PREMIER",
+      "date": "2027-01-02 (土)",
+      "match": "横浜BC vs A千葉",
+      "venue": "横浜BUNTAI",
+      "crew": "豊田 康平 ／ 冨士 将史 ／ 上山 正智",
+      "groups": [
+        "shimane"
+      ],
+      "hits": {
+        "shimane": [
+          "豊田 康平"
+        ]
+      },
+      "status": "final",
+      "verified": true,
+      "live_url": "https://basketball.mb.softbank.jp/lives/506736",
+      "source_url": "https://www.bleague.jp/game_detail/?ScheduleKey=506736&tab=4"
+    },
     {
       "key": "506731",
       "league": "B.PREMIER",

@@ -1,8 +1,8 @@
-# ID=bl:506731
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506731&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 川崎 VS 秋田 | B.LEAGUE（Bリーグ）公式サイト
+# ID=bl:506741
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506741&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 佐賀 VS 大阪 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2027-01-02T11:47:40+09:00
+# 取得: 2027-01-02T21:28:10+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,97 +22,98 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/01 川崎 VS 秋田
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 佐賀 VS 大阪
 B.PREMIER
 B.ONE
 B.NEXT
-14:05
+FINAL
 北海道
--
+88
 宇都宮
--
-14:05
+87
+FINAL
 仙台
--
+100
 京都
--
-14:05
+90
+FINAL
 富山
--
+77
 東京SR
--
-14:05
+97
+FINAL
 名古屋D
--
+80
 三河
--
-14:05
+76
+FINAL
 佐賀
--
+82
 大阪
--
-14:05
+81
+FINAL
 琉球
--
+92
 千葉J
--
-15:05
+81
+FINAL
 長崎
--
+71
 広島
--
-15:05
+79
+FINAL
 横浜BC
--
+74
 A千葉
--
-15:05
+91
+FINAL
 三遠
--
+87
 滋賀
--
-15:05
+110
+FINAL
 島根
--
+76
 茨城
--
-2027.01.01（金）
+74
+2027.01.02（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
-川崎ブレイブサンダース
+佐賀バルーナーズ
 
-B.PREMIER｜東地区 10位
-75
+B.PREMIER｜西地区 12位
+82
 HOME
 
-神奈川県｜とどろき
+佐賀県｜Sアリ
 
-15:05 TIP OFF
+14:05 TIP OFF
 
-19
-1Q
-18
-20
-2Q
 17
-18
+1Q
+9
+24
+2Q
+20
+21
 3Q
-19
-18
+31
+20
 4Q
-18
+21
 
 FINAL
 
-秋田ノーザンハピネッツ
+大阪エヴェッサ
 
-B.PREMIER｜東地区 13位
-72
+B.PREMIER｜西地区 13位
+81
 AWAY
-会場：東急ドレッセとどろきアリーナ
-人数：4433人
-レフェリー：加藤 誉樹／北沢 あや子／上西 星太
-ハイライト
+会場：SAGAアリーナ
+人数：4316人
+レフェリー：漆間 大吾／橋本 恵一／井出 啓太
+見逃し配信
+試合情報
 
 SHARE ON :
 
@@ -125,12 +126,12 @@ SHARE ON :
 テキスト速報
 ボックススコア
 関連リンク
-川崎ブレイブサンダース
+佐賀バルーナーズ
 HOME
 
 試合レポート
 
-秋田ノーザンハピネッツ
+大阪エヴェッサ
 AWAY
 
 試合レポート

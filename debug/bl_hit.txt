@@ -2,7 +2,7 @@
 # URL=https://www.bleague.jp/game_detail/?ScheduleKey=506741&tab=4
 # TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 佐賀 VS 大阪 | B.LEAGUE（Bリーグ）公式サイト
 # LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2027-01-02T23:53:44+09:00
+# 取得: 2027-01-03T01:28:08+09:00
 
 SDGs等への取り組み
 グッズ
@@ -26,56 +26,71 @@ B.LEAGUE
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
+14:05
 北海道
-88
+-
 宇都宮
-87
-FINAL
+-
+14:05
 仙台
-100
+-
 京都
-90
-FINAL
+-
+14:05
 富山
-77
+-
 東京SR
-97
-FINAL
+-
+14:05
 名古屋D
-80
+-
 三河
-76
-FINAL
+-
+14:05
+神戸
+-
+信州
+-
+14:05
 佐賀
-82
+-
 大阪
-81
-FINAL
+-
+14:05
 琉球
-92
+-
 千葉J
-81
-FINAL
-長崎
-71
-広島
-79
-FINAL
+-
+15:05
+A東京
+-
+群馬
+-
+15:05
+川崎
+-
+秋田
+-
+15:05
 横浜BC
-74
+-
 A千葉
-91
-FINAL
+-
+15:05
 三遠
-87
+-
 滋賀
-110
-FINAL
+-
+15:05
 島根
-76
+-
 茨城
-74
+-
+17:05
+長崎
+-
+広島
+-
 2027.01.02（土）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
@@ -112,7 +127,7 @@ AWAY
 会場：SAGAアリーナ
 人数：4316人
 レフェリー：漆間 大吾／橋本 恵一／井出 啓太
-見逃し配信
+ハイライト
 試合情報
 
 SHARE ON :

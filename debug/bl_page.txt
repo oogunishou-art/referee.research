@@ -1,8 +1,8 @@
-# ID=bl:506742
-# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506742&tab=4
-# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 琉球 VS 千葉J | B.LEAGUE（Bリーグ）公式サイト
-# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/']
-# 取得: 2027-01-02T23:53:38+09:00
+# ID=bl:506755
+# URL=https://www.bleague.jp/game_detail/?ScheduleKey=506755&tab=4
+# TITLE=りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/03 琉球 VS 千葉J | B.LEAGUE（Bリーグ）公式サイト
+# LIVEリンク=['https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=bleague_bleague_021', 'https://basketball.mb.softbank.jp/', 'https://www.bleague.jp/basketlive/', 'https://basketball.mb.softbank.jp/?utm_source=bleague&utm_medium=bleague&utm_campaign=227']
+# 取得: 2027-01-03T01:27:22+09:00
 
 SDGs等への取り組み
 グッズ
@@ -22,100 +22,106 @@ B.LEAGUE
 ライブ配信
 
 チケット購入
-日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/02 琉球 VS 千葉J
+日程・結果  りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦 2027/01/03 琉球 VS 千葉J
 B.PREMIER
 B.ONE
 B.NEXT
-FINAL
+14:05
 北海道
-88
+-
 宇都宮
-87
-FINAL
+-
+14:05
 仙台
-100
+-
 京都
-90
-FINAL
+-
+14:05
 富山
-77
+-
 東京SR
-97
-FINAL
+-
+14:05
 名古屋D
-80
+-
 三河
-76
-FINAL
+-
+14:05
+神戸
+-
+信州
+-
+14:05
 佐賀
-82
+-
 大阪
-81
-FINAL
+-
+14:05
 琉球
-92
+-
 千葉J
-81
-FINAL
-長崎
-71
-広島
-79
-FINAL
+-
+15:05
+A東京
+-
+群馬
+-
+15:05
+川崎
+-
+秋田
+-
+15:05
 横浜BC
-74
+-
 A千葉
-91
-FINAL
+-
+15:05
 三遠
-87
+-
 滋賀
-110
-FINAL
+-
+15:05
 島根
-76
+-
 茨城
-74
-2027.01.02（土）
+-
+17:05
+長崎
+-
+広島
+-
+2027.01.03（日）
 りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦
 
 琉球ゴールデンキングス
 
 B.PREMIER｜西地区 4位
-92
+--
 HOME
 
 沖縄県｜沖アリ
 
 14:05 TIP OFF
 
-22
-1Q
-14
-29
-2Q
-26
-24
-3Q
-23
-17
-4Q
-18
-
-FINAL
+VS
 
 千葉ジェッツ
 
 B.PREMIER｜東地区 7位
-81
+--
 AWAY
 会場：沖縄サントリーアリーナ
-人数：8668人
-レフェリー：市川 雄介／高城 邦弘／守谷 圭介
-見逃し配信
+
+チケット購入
 
 SHARE ON :
 
+放送予定
+バスケットLIVE
+Amazon Prime Video
+DAZN
+U-NEXT
 クラブデータ
 試合レポート
 テキスト速報
@@ -127,14 +133,8 @@ SHARE ON :
 関連リンク
 琉球ゴールデンキングス
 HOME
-
-試合レポート
-
 千葉ジェッツ
 AWAY
-
-試合レポート
-
 おすすめコンテンツ​
 
 はじめてのB.LEAGUE
